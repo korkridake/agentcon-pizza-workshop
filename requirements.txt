@@ -1,5 +1,6 @@
 openai 
 azure-identity 
-azure-ai-projects==2.0.0b1
+azure-ai-projects
 jsonref
 python-dotenv
+agent-framework
